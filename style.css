@@ -1159,3 +1159,25 @@ footer .footer-section .footer-lists .footer-intro .website-icon {
   }
   /* subscription style - end */
 }
+
+/* Location filter styles */
+
+.location-select {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+  appearance: none;
+  -webkit-appearance: none;
+  padding: 0;
+}
+
+/* Copy styling from .filter-section p for consistency */
+.location-select {
+  font-size: 12px;
+  font-weight: normal;
+  color: var(--grey-color);
+}
