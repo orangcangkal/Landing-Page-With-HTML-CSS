@@ -1,0 +1,46 @@
+{
+  "communities": {
+    "0": [
+      "script",
+      "script_db",
+      "script_explorebtn",
+      "script_locationselect",
+      "script_resultsbox",
+      "script_showcities",
+      "script_showmessage"
+    ]
+  },
+  "cohesion": {
+    "0": 0.2857142857142857
+  },
+  "gods": [
+    {
+      "id": "script_db",
+      "label": "db",
+      "degree": 1
+    },
+    {
+      "id": "script_explorebtn",
+      "label": "exploreBtn",
+      "degree": 1
+    },
+    {
+      "id": "script_locationselect",
+      "label": "locationSelect",
+      "degree": 1
+    },
+    {
+      "id": "script_resultsbox",
+      "label": "resultsBox",
+      "degree": 1
+    }
+  ],
+  "surprises": [],
+  "questions": [
+    {
+      "type": "no_signal",
+      "question": null,
+      "why": "Not enough signal to generate questions. This usually means the corpus has no AMBIGUOUS edges, no bridge nodes, no INFERRED relationships, and all communities are tightly cohesive. Add more files or run with --mode deep to extract richer edges."
+    }
+  ]
+}

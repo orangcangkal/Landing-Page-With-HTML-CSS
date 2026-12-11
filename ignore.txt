@@ -1,0 +1,11 @@
+//bikin claude.md 
+pada proyek ini bikin file claude.md untuk mempetakan seluruh proyek. Claude Code otomatis membaca file CLAUDE.md setiap kali sesi baru dimulai. Buat file ini di folder proyek Anda sebagai "peta" agar AI langsung paham aturan main tanpa perlu menebak-nebak isi folder. maksimal hanya 15 baris
+
+//bikin harness (testing sabuk pengaman otomatis)
+Ketiga, Build the Harness. Latar belakangnya itu karena dulu kalau programmer ngecek atau perubahan kode dari orang lain itu harus dipelotin tuh baris per baris, mana yang hijau mana yang merah. Nah, di zaman sekarang itu udah nggak bisa, karena setiap jam ada ribuan baris kode baru yang dibuat sama AI, dan itu nggak mungkin dicek sama mata manusia lagi.
+untuk proyek website howtofix bikin yang namanya itu harness atau validasi otomatis, mulai dari type check, integration test, sampai ke nyambungin ke MCP (Model Context Protocol).
+Jadi sebagai orang yang tetap mau bekerja sebagai programmer, kalian wajib nguasain tiga hal ini untuk diterima di industri zaman sekarang. Jangan lupa like and share kalau kalian suka dengan konten-konten berat seperti ini.
+bikin prompt agar claude code local ai saya paham
+
+//graphify install tiap project
+//graphify claude install && graphify extract . --code-only && graphify cluster-only . --no-label && graphify hook install

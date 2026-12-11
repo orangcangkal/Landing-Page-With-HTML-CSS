@@ -1,0 +1,22 @@
+{
+  "script.js": {
+    "mtime": 1796887275.895133,
+    "seen": 1796955066.4154382,
+    "ast_hash": "98e809296aac190bac967caa2bd5d2a0",
+    "semantic_hash": "98e809296aac190bac967caa2bd5d2a0"
+  },
+  "style.css": {
+    "mtime": 1796886740.0689163,
+    "seen": 1796955066.415509,
+    "ast_hash": "75d78d6bf5534a36e7d81de7b4e12a25",
+    "semantic_hash": "75d78d6bf5534a36e7d81de7b4e12a25",
+    "ast_empty": true
+  },
+  ".claude/settings.json": {
+    "mtime": 1796955085.574209,
+    "seen": 1796955372.9629529,
+    "ast_hash": "566994951b7e49bced843e1ae4105b42",
+    "semantic_hash": "566994951b7e49bced843e1ae4105b42",
+    "ast_empty": true
+  }
+}
