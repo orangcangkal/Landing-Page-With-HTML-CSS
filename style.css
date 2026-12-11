@@ -1160,6 +1160,25 @@ footer .footer-section .footer-lists .footer-intro .website-icon {
   /* subscription style - end */
 }
 
+.city-results {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.city-card {
+  padding: 12px 24px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  font-weight: 600;
+}
+
+.city-message {
+  margin: 0;
+}
+
 /* Location filter styles */
 
 .location-select {
