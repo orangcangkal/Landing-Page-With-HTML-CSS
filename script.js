@@ -28,7 +28,43 @@ function showCities(cities) {
   });
 }
 
+async function loadGuests() {
+  const guestSelect = document.getElementById('guest-select');
+
+  // Reset the select to only placeholder option
+  guestSelect.innerHTML = '<option value="" disabled selected>Number of guest</option>';
+
+  try {
+    const { data, error } = await db
+      .from('guest')
+      .select('name')
+      .order('id', { ascending: true });
+
+    if (error) {
+      console.error(error);
+      return;
+    }
+
+    if (!data || data.length === 0) {
+      return;
+    }
+
+    // Clear existing options and add new ones
+    guestSelect.innerHTML = '<option value="" disabled selected>Number of guest</option>';
+
+    data.forEach((row) => {
+      const option = document.createElement('option');
+      option.value = row.name;
+      option.textContent = row.name;
+      guestSelect.appendChild(option);
+    });
+  } catch (err) {
+    console.error(err);
+  }
+}
+
 exploreBtn.addEventListener('click', async () => {
+  await loadGuests();
   const country = locationSelect.value;
 
   if (!country) {
